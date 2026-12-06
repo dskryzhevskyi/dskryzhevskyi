@@ -1,11 +1,9 @@
-### Senior C#/.NET Engineer • Distributed Systems, High-Throughput Backends & ETL
+### Senior C# and .NET Engineer · Legacy Modernization and Systems Integration
 
-I design and optimize business-critical software from first principles, focusing on predictable latency, data locality, and clean architectural boundaries over unnecessary abstractions.
+I modernize existing codebases and build reliable C# and .NET backends, distributed systems, ETL pipelines, and API integrations focused on data integrity, predictable performance, and clear boundaries.
 
-**Core Focus:**
-- High-load C#/.NET backend services and distributed architectures
-- Automated ETL pipelines normalizing complex multi-vendor data at scale
-- Memory allocation, GC pressure, and SQL database performance tuning
-- Hardware, payment terminal, and enterprise API integrations
+- **Core Stack:** C#, .NET (.NET 6, .NET 5, .NET Core, .NET Standard, .NET Framework), ASP.NET Core, EF Core, Dapper, SQL Server, MySQL, TypeScript, React, Docker
+- **Legacy Modernization, ETL and API Integrations:** Incremental decomposition, adapter layers, COM and interop bridges, REST, SOAP, WCF, FTP, FTPS, OAuth 2.0, CSV, TSV, XML, JSON, HTML, batching, deduplication, retry and rate-limit handling
+- **Distributed Systems, AI and Quality:** Service boundaries, practical AI-assisted engineering with strict specifications and verification, SQL and memory tuning, and automated tests (xUnit, NUnit, MSTest, Cypress)
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/dskryzhevskyi/) · `dskrizhewsky@gmail.com`
+Get in touch via [skryzhevskyi.com](https://skryzhevskyi.com) or read engineering notes at [skrz.pro](https://skrz.pro).

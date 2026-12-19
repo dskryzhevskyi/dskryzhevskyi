@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="56" height="52" viewBox="0 0 56 52"><title>Stack Overflow</title>
-<defs><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#b497ff"/><stop offset=".48" stop-color="#335693"/><stop offset="1" stop-color="#41ecfa"/></linearGradient><radialGradient id="surface" cx=".28" cy=".03" r="1.1"><stop stop-color="#1b2a52"/><stop offset=".7" stop-color="#07142b"/><stop offset="1" stop-color="#030c20"/></radialGradient></defs>
-<rect x="6" y="4" width="44" height="44" rx="12" fill="url(#surface)" stroke="url(#edge)" stroke-width="1.35"/>
-<g transform="translate(15 13) scale(1.08333)" fill="none" color="#4cece9" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.05" stroke-linecap="butt"><path d="M3 15v7h17v-7M6 18h11M6.5 14l10.8 1.3M7.6 9.9 18 13M9.7 5.7l9.4 5M13 1.7l7.8 7"/></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="56" height="52" viewBox="0 0 56 52">
+<title>Stack Overflow</title><defs>
+<linearGradient id="face" gradientUnits="userSpaceOnUse" x1="7" y1="1" x2="16" y2="22"><stop stop-color="#fff2be"/><stop offset=".48" stop-color="#ffab4a"/><stop offset="1" stop-color="#f26428"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffab4a" stop-opacity=".28"/><stop offset="1" stop-color="#f26428" stop-opacity="0"/></radialGradient>
+<g id="mark" transform="rotate(-8 28 25) translate(28 25) skewX(-5) scale(1.64) translate(-12 -12)"><path d="M2.6 15h2.1v6h14.2v-6H21v8H2.6zM6 17.2h11.5v2.15H6zM6.5 13.1l11.4 1.4-.26 2.12-11.4-1.4zM7.9 9l10.9 3.45-.65 2.04L7.25 11.04zM10 4.9l10 5.7-1.08 1.88-10-5.7zM13.45.95l8.72 7.5-1.4 1.63-8.72-7.5z"/></g>
+</defs>
+<ellipse cx="28" cy="26" rx="28" ry="26" fill="url(#glow)"/>
+<use xlink:href="#mark" x="-1.152" y="2.4" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="#101933"/><use xlink:href="#mark" x="-0.864" y="1.8" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="#8c3118"/><use xlink:href="#mark" x="-0.576" y="1.2" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="#f26428"/><use xlink:href="#mark" x="-0.288" y="0.6" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="#f26428"/><use xlink:href="#mark" x="0" y="0" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="url(#face)"/>
+
+</svg>

@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="56" height="52" viewBox="0 0 56 52"><title>Personal website</title>
-<defs><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#b497ff"/><stop offset=".48" stop-color="#335693"/><stop offset="1" stop-color="#41ecfa"/></linearGradient><radialGradient id="surface" cx=".28" cy=".03" r="1.1"><stop stop-color="#1b2a52"/><stop offset=".7" stop-color="#07142b"/><stop offset="1" stop-color="#030c20"/></radialGradient></defs>
-<rect x="6" y="4" width="44" height="44" rx="12" fill="url(#surface)" stroke="url(#edge)" stroke-width="1.35"/>
-<g transform="translate(15 13) scale(1.08333)" fill="none" color="#b49aff" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19M4.6 6.2Q12 10 19.4 6.2M4.6 17.8Q12 14 19.4 17.8"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="56" height="52" viewBox="0 0 56 52">
+<title>Personal website</title><defs>
+<linearGradient id="face" gradientUnits="userSpaceOnUse" x1="7" y1="1" x2="16" y2="22"><stop stop-color="#eedcff"/><stop offset=".48" stop-color="#b785fa"/><stop offset="1" stop-color="#7344d4"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#b785fa" stop-opacity=".28"/><stop offset="1" stop-color="#7344d4" stop-opacity="0"/></radialGradient>
+<g id="mark" transform="rotate(-14 28 25) translate(28 25) skewX(-5) scale(1.66) translate(-12 -12)"><g fill="none" stroke="inherit" stroke-width="inherit"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.25" ry="9.5"/><path d="M2.5 12h19M4.6 6.2Q12 10 19.4 6.2M4.6 17.8Q12 14 19.4 17.8"/></g></g>
+</defs>
+<ellipse cx="28" cy="26" rx="28" ry="26" fill="url(#glow)"/>
+<use xlink:href="#mark" x="-1.152" y="2.4" stroke-width="1.55" stroke="#101933"/><use xlink:href="#mark" x="-0.864" y="1.8" stroke-width="1.55" stroke="#382064"/><use xlink:href="#mark" x="-0.576" y="1.2" stroke-width="1.55" stroke="#7344d4"/><use xlink:href="#mark" x="-0.288" y="0.6" stroke-width="1.55" stroke="#7344d4"/><use xlink:href="#mark" x="0" y="0" stroke-width="1.55" stroke="url(#face)"/>
+
+</svg>

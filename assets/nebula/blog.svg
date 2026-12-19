@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="56" height="52" viewBox="0 0 56 52"><title>Engineering blog</title>
-<defs><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#b497ff"/><stop offset=".48" stop-color="#335693"/><stop offset="1" stop-color="#41ecfa"/></linearGradient><radialGradient id="surface" cx=".28" cy=".03" r="1.1"><stop stop-color="#1b2a52"/><stop offset=".7" stop-color="#07142b"/><stop offset="1" stop-color="#030c20"/></radialGradient></defs>
-<rect x="6" y="4" width="44" height="44" rx="12" fill="url(#surface)" stroke="url(#edge)" stroke-width="1.35"/>
-<g transform="translate(15 13) scale(1.08333)" fill="none" color="#71ddff" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6 Q7 3 2 4.5V19Q7 17.5 12 20.5Q17 17.5 22 19V4.5Q17 3 12 6V20.5"/><path d="M5 9q2-.3 4 .5M5 13q2-.3 4 .5M15 9.5q2-.8 4-.5M15 13.5q2-.8 4-.5"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="56" height="52" viewBox="0 0 56 52">
+<title>Engineering blog</title><defs>
+<linearGradient id="face" gradientUnits="userSpaceOnUse" x1="7" y1="1" x2="16" y2="22"><stop stop-color="#d6ffff"/><stop offset=".48" stop-color="#56eaff"/><stop offset="1" stop-color="#1485d3"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#56eaff" stop-opacity=".28"/><stop offset="1" stop-color="#1485d3" stop-opacity="0"/></radialGradient>
+<g id="mark" transform="rotate(7 28 25) translate(28 25) skewX(-5) scale(1.65) translate(-12 -12)"><path d="M.8 5.3L2 5v13.2q5-1.6 9.5 2.4Q6 18 1 20zM23.2 5.3L22 5v13.2q-5-1.6-9.5 2.4Q18 18 23 20zM3 3.2q4-1.5 8.55 2.2V19Q7 15.8 3 17ZM21 3.2q-4-1.5-8.55 2.2V19Q17 15.8 21 17Z"/></g>
+</defs>
+<ellipse cx="28" cy="26" rx="28" ry="26" fill="url(#glow)"/>
+<use xlink:href="#mark" x="-1.152" y="2.4" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="#101933"/><use xlink:href="#mark" x="-0.864" y="1.8" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="#063779"/><use xlink:href="#mark" x="-0.576" y="1.2" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="#1485d3"/><use xlink:href="#mark" x="-0.288" y="0.6" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="#1485d3"/><use xlink:href="#mark" x="0" y="0" stroke="#162958" stroke-linejoin="round" stroke-width="0.44" paint-order="stroke fill" fill="url(#face)"/>
+<path transform="rotate(7 28 25) translate(28 25) skewX(-5) scale(1.65) translate(-12 -12)" fill="#095599" d="M12.45 5.4 21 3.2V17Q17 15.8 12.45 19Z" opacity=".23"/><path transform="rotate(7 28 25) translate(28 25) skewX(-5) scale(1.65) translate(-12 -12)" fill="none" stroke="#053976" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M8.8 7.7 5.7 10l3.1 2.8M15.2 7.7l3.1 2.3-3.1 2.8"/>
+</svg>

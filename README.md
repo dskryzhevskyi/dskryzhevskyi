@@ -18,13 +18,13 @@ I'm particularly interested in software architecture, performance engineering, a
 
 Here on GitHub, I share practical projects, explore new technologies, and experiment with different engineering approaches.
 
-## ⚙️ What I work on
+## <img src="./assets/nebula/engineering.svg" alt="" width="26" height="26" align="absmiddle"> What I work on
 
 - **Backend Engineering** — C#, .NET, ASP.NET Core, EF Core, Dapper, distributed systems
 - **Data Engineering** — ETL pipelines, data processing, PostgreSQL, SQL Server, MySQL
 - **Systems Integration** — REST APIs, OAuth 2.0, interoperability, system modernization
 - **Performance Engineering** — memory management, concurrency, SQL and runtime optimization
 
-## 🌐 Let's Connect
+## <img src="./assets/nebula/connect.svg" alt="" width="26" height="26" align="absmiddle"> Let's Connect
 
 I'm always open to interesting projects, technical discussions, and new business opportunities.

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28" height="28" viewBox="5 3 46 46">
+<title>Engineering</title><defs>
+<linearGradient id="face" gradientUnits="userSpaceOnUse" x1="7" y1="1" x2="16" y2="22"><stop stop-color="#eedcff"/><stop offset=".48" stop-color="#b785fa"/><stop offset="1" stop-color="#7344d4"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#b785fa" stop-opacity=".28"/><stop offset="1" stop-color="#7344d4" stop-opacity="0"/></radialGradient>
+<g id="mark" transform="rotate(-8 28 25) translate(28 25) skewX(-5) scale(1.83) translate(-12 -12)"><path fill-rule="evenodd" d="M19.39 8.94L19.76 10.06L22.24 10.19L22.24 13.81L19.76 13.94L19.39 15.06L18.86 16.12L20.52 17.97L17.97 20.52L16.12 18.86L15.06 19.39L13.94 19.76L13.81 22.24L10.19 22.24L10.06 19.76L8.94 19.39L7.88 18.86L6.03 20.52L3.48 17.97L5.14 16.12L4.61 15.06L4.24 13.94L1.76 13.81L1.76 10.19L4.24 10.06L4.61 8.94L5.14 7.88L3.48 6.03L6.03 3.48L7.88 5.14L8.94 4.61L10.06 4.24L10.19 1.76L13.81 1.76L13.94 4.24L15.06 4.61L16.12 5.14L17.97 3.48L20.52 6.03L18.86 7.88Z M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"/></g>
+</defs>
+<ellipse cx="28" cy="26" rx="28" ry="26" fill="url(#glow)"/>
+<use xlink:href="#mark" x="-1.152" y="2.4" fill="#101933"/><use xlink:href="#mark" x="-0.864" y="1.8" fill="#382064"/><use xlink:href="#mark" x="-0.576" y="1.2" fill="#7344d4"/><use xlink:href="#mark" x="-0.288" y="0.6" fill="#7344d4"/><use xlink:href="#mark" x="0" y="0" fill="url(#face)"/>
+
+</svg>

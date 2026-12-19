@@ -1,3 +1,15 @@
+<p align="center">
+  <img src="./assets/nebula/github-orbit-nebula.png" width="100%" alt="Dmytro Skryzhevskyi — C# &amp; .NET Engineering">
+</p>
+
+<p align="center">
+  <a href="https://skryzhevskyi.com/"><img src="./assets/nebula/website.svg" width="56" height="52" alt="Personal website" title="Personal website"></a>
+  <a href="https://skrz.pro/"><img src="./assets/nebula/blog.svg" width="56" height="52" alt="Engineering blog" title="Engineering blog"></a>
+  <a href="https://www.linkedin.com/in/dskryzhevskyi/"><img src="./assets/nebula/linkedin.svg" width="56" height="52" alt="LinkedIn" title="LinkedIn"></a>
+  <a href="https://x.com/dskryzhevskyi"><img src="./assets/nebula/x.svg" width="56" height="52" alt="X" title="X"></a>
+  <a href="https://stackoverflow.com/users/21795303/dmytro"><img src="./assets/nebula/stackoverflow.svg" width="56" height="52" alt="Stack Overflow" title="Stack Overflow"></a>
+</p>
+
 # Hi, I'm Dmytro Skryzhevskyi
 
 I'm a **Senior C# & .NET Engineer** who enjoys building scalable backend systems, solving complex integration challenges, and exploring how things work under the hood.
@@ -16,6 +28,3 @@ Here on GitHub, I share practical projects, explore new technologies, and experi
 ## 🌐 Let's Connect
 
 I'm always open to interesting projects, technical discussions, and new business opportunities.
-
-[![Website](https://img.shields.io/badge/Website-skryzhevskyi.com-21759B?style=flat&logo=wordpress&logoColor=white)](https://skryzhevskyi.com)
-[![Blog](https://img.shields.io/badge/Blog-skrz.pro-111827?style=flat&logo=rss&logoColor=white)](https://skrz.pro)

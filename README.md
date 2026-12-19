@@ -7,7 +7,7 @@
   <a href="https://skrz.pro/"><img src="./assets/nebula/blog.svg" width="56" height="52" alt="Engineering blog" title="Engineering blog"></a>
   <a href="https://www.linkedin.com/in/dskryzhevskyi/"><img src="./assets/nebula/linkedin.svg" width="56" height="52" alt="LinkedIn" title="LinkedIn"></a>
   <a href="https://x.com/dskryzhevskyi"><img src="./assets/nebula/x.svg" width="56" height="52" alt="X" title="X"></a>
-  <a href="https://stackoverflow.com/users/21795303/dmytro"><img src="./assets/nebula/stackoverflow.svg" width="56" height="52" alt="Stack Overflow" title="Stack Overflow"></a>
+  <a href="https://stackoverflow.com/users/dskryzhevskyi"><img src="./assets/nebula/stackoverflow.svg" width="56" height="52" alt="Stack Overflow" title="Stack Overflow"></a>
 </p>
 
 # Hi, I'm Dmytro Skryzhevskyi
